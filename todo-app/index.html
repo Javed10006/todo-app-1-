@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My To-Do List</h1>
+
+    <!-- Form for adding a new task -->
+    <form id="task-form" class="task-form" novalidate>
+      <label for="task-input" class="visually-hidden">New task title</label>
+      <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off">
+      <button type="submit" class="btn btn-add">Add Task</button>
+    </form>
+
+    <!-- Validation message (shown when the input is empty) -->
+    <p id="form-message" class="form-message" role="alert"></p>
+
+    <!-- Completion counter, e.g. "3 of 8 completed" -->
+    <p id="counter" class="counter"></p>
+
+    <!-- Loading / error / empty messages appear here -->
+    <p id="status-message" class="status-message" role="status"></p>
+
+    <!-- Tasks are built here by ui.js -->
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <!-- Only one script is loaded: main.js imports the others -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
